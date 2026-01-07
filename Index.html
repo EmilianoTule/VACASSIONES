@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mis Vacaciones</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>VACACIONES</h1>
+
+        <div class="botones">
+            <button onclick="mostrarSemana(1)">Semana 1</button>
+            <button onclick="mostrarSemana(2)">Semana 2</button>
+        </div>
+
+        <div id="contenido" class="contenido">
+            <p>Haz clic en un botón para ver lo que hice en mis vacaciones.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Alumno: Emiliano Martínez Tule | Grupo:503| Fecha:08/01/2025</p>
+    </footer>
+
+    <script>
+        function mostrarSemana(semana) {
+            const contenido = document.getElementById("contenido");
+
+            if (semana === 1) {
+                contenido.innerHTML = `
+                    <h2>Semana 1</h2>
+                    <ul>
+                        <li>Fui a traer leña al monte de sacango y ya.</li>
+                        <li>Me fui de chalan a la casa de mi primo.</li>
+                        <li>Aprendí que las vacaciones no són para siempre.</li>
+                    </ul>
+                    <img src="1.jpeg" alt="Semana 1">
+                `;
+            } else {
+                contenido.innerHTML = `
+                    <h2>Semana 2</h2>
+                    <ul>
+                        <li>Me quedé en casa descansando.</li>
+                        <li>Pasé tiempo con mis amigos.</li>
+                        <li>Aprendí a cocinar algo nuevo porque ya soy niño grande :(.</li>
+                    </ul>
+                    <img src="2.jpeg" alt="Semana 2">
+                `;
+            }
+        }
+    </script>
+
+</body>
+</html>
